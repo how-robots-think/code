@@ -1,0 +1,202 @@
+{
+  "what": "Measured result of the model shown in the video, on the 12 held-out starts (config/splits.json: heldout), run once after the checkpoint and deployment setting were frozen on validation.",
+  "measured_on": "2026-11-06, LeRobot 0.6.1, MuJoCo 3.17.0, PyTorch 2.7.1+cpu, policy on CPU",
+  "successes": 11,
+  "trials": 12,
+  "model_sha256": "f487511bef9079db4f984b9d9ed0efbdfe4cc5877d8748dbf8bf9e00ba07a4f6",
+  "n_action_steps": 1,
+  "chunk_size": 50,
+  "temporal_ensemble_coeff": 0.01,
+  "success_rule": "two-jaw contact, lift > 4 cm, actual release, then for the final 30 frames (1 s): whole cube in the bin, speed < 0.01 m/s, jaw open, no jaw contact",
+  "failure_note": "9005: the cube ends in the bin, but it was released late (about 12.37 s of a 13 s episode), so only 21 of the final 30 frames are settled. Counted as a failure.",
+  "results": [
+    {
+      "index": 9000,
+      "start_xy": [
+        0.23484,
+        -0.062247
+      ],
+      "success": true,
+      "maximum_cube_rise_m": 0.099,
+      "two_jaw_contact_observed": true,
+      "actual_release_after_lift": true,
+      "contained_at_end": true,
+      "settled_final_frames": "30/30"
+    },
+    {
+      "index": 9001,
+      "start_xy": [
+        0.242807,
+        -0.052785
+      ],
+      "success": true,
+      "maximum_cube_rise_m": 0.0992,
+      "two_jaw_contact_observed": true,
+      "actual_release_after_lift": true,
+      "contained_at_end": true,
+      "settled_final_frames": "30/30"
+    },
+    {
+      "index": 9002,
+      "start_xy": [
+        0.239696,
+        -0.055472
+      ],
+      "success": true,
+      "maximum_cube_rise_m": 0.0991,
+      "two_jaw_contact_observed": true,
+      "actual_release_after_lift": true,
+      "contained_at_end": true,
+      "settled_final_frames": "30/30"
+    },
+    {
+      "index": 9003,
+      "start_xy": [
+        0.245136,
+        -0.053337
+      ],
+      "success": true,
+      "maximum_cube_rise_m": 0.0991,
+      "two_jaw_contact_observed": true,
+      "actual_release_after_lift": true,
+      "contained_at_end": true,
+      "settled_final_frames": "30/30"
+    },
+    {
+      "index": 9004,
+      "start_xy": [
+        0.233008,
+        -0.053559
+      ],
+      "success": true,
+      "maximum_cube_rise_m": 0.0992,
+      "two_jaw_contact_observed": true,
+      "actual_release_after_lift": true,
+      "contained_at_end": true,
+      "settled_final_frames": "30/30"
+    },
+    {
+      "index": 9005,
+      "start_xy": [
+        0.247386,
+        -0.047702
+      ],
+      "success": false,
+      "maximum_cube_rise_m": 0.0975,
+      "two_jaw_contact_observed": true,
+      "actual_release_after_lift": true,
+      "contained_at_end": true,
+      "settled_final_frames": "21/30"
+    },
+    {
+      "index": 9006,
+      "start_xy": [
+        0.244105,
+        -0.050769
+      ],
+      "success": true,
+      "maximum_cube_rise_m": 0.0993,
+      "two_jaw_contact_observed": true,
+      "actual_release_after_lift": true,
+      "contained_at_end": true,
+      "settled_final_frames": "30/30"
+    },
+    {
+      "index": 9007,
+      "start_xy": [
+        0.235557,
+        -0.062221
+      ],
+      "success": true,
+      "maximum_cube_rise_m": 0.0992,
+      "two_jaw_contact_observed": true,
+      "actual_release_after_lift": true,
+      "contained_at_end": true,
+      "settled_final_frames": "30/30"
+    },
+    {
+      "index": 9008,
+      "start_xy": [
+        0.244258,
+        -0.047979
+      ],
+      "success": true,
+      "maximum_cube_rise_m": 0.0991,
+      "two_jaw_contact_observed": true,
+      "actual_release_after_lift": true,
+      "contained_at_end": true,
+      "settled_final_frames": "30/30"
+    },
+    {
+      "index": 9009,
+      "start_xy": [
+        0.241777,
+        -0.051352
+      ],
+      "success": true,
+      "maximum_cube_rise_m": 0.0987,
+      "two_jaw_contact_observed": true,
+      "actual_release_after_lift": true,
+      "contained_at_end": true,
+      "settled_final_frames": "30/30"
+    },
+    {
+      "index": 9010,
+      "start_xy": [
+        0.243136,
+        -0.057708
+      ],
+      "success": true,
+      "maximum_cube_rise_m": 0.0993,
+      "two_jaw_contact_observed": true,
+      "actual_release_after_lift": true,
+      "contained_at_end": true,
+      "settled_final_frames": "30/30"
+    },
+    {
+      "index": 9011,
+      "start_xy": [
+        0.242305,
+        -0.050524
+      ],
+      "success": true,
+      "maximum_cube_rise_m": 0.0993,
+      "two_jaw_contact_observed": true,
+      "actual_release_after_lift": true,
+      "contained_at_end": true,
+      "settled_final_frames": "30/30"
+    }
+  ],
+  "validation_selection": [
+    {
+      "checkpoint_step": 2000,
+      "n_action_steps": 25,
+      "temporal_ensemble_coeff": null,
+      "validation_successes": "1/6"
+    },
+    {
+      "checkpoint_step": 2000,
+      "n_action_steps": 50,
+      "temporal_ensemble_coeff": null,
+      "validation_successes": "4/6"
+    },
+    {
+      "checkpoint_step": 2000,
+      "n_action_steps": 1,
+      "temporal_ensemble_coeff": 0.01,
+      "validation_successes": "5/6"
+    },
+    {
+      "checkpoint_step": 4000,
+      "n_action_steps": 50,
+      "temporal_ensemble_coeff": null,
+      "validation_successes": "2/6"
+    },
+    {
+      "checkpoint_step": 4000,
+      "n_action_steps": 1,
+      "temporal_ensemble_coeff": 0.01,
+      "validation_successes": "1/6"
+    }
+  ]
+}
