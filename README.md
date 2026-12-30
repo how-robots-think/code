@@ -9,6 +9,7 @@ on a laptop or in Colab.
 | [Learning to tidy](so101-learning-to-tidy/) | SO-101 arm in MuJoCo: scripted demos, a LeRobot dataset, ACT training and a held-out evaluation (11/12) | [README](so101-learning-to-tidy/README.md), runs on a laptop CPU |
 | [Robots you can build](build-your-own-robots/) | 20 open-source robots with free build files (3D-print parts, CAD, parts list), with the makers' prices | [README](build-your-own-robots/README.md) |
 | [IKEA cart robot](ikea-cart/) | Turn a $40 IKEA cart into a robot with two arms: parts, 3D files, build guide, code, real cost and tips (XLeRobot) | [README](ikea-cart/README.md) |
+| [Robot dogs](robot-dogs/) | 23 robot dogs with a free 3D model, the 2 you can build at home with their prices, and a free AI to make one walk | [README](robot-dogs/README.md) |
 | [Robot hands](robot-hands/) | 13 robot hands with a free simulation model, and the 5 you can build yourself with their prices | [README](robot-hands/README.md) |
 
 Licence: [Apache-2.0](LICENSE). Robot models and third-party work keep their own licences, credited in each folder.
